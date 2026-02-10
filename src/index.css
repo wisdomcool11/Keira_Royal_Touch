@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root{
+    --primary: #6B3E26 ;
+    --Secondary: #A47148;
+    --Accent: #D2B48C ;
+    --Background: #FAF7F2;
+    --Text: #2B1B12;
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    font-size: 1rem;
+    font-family: "Poppins", sans-serif;
+    background-color: var(--Background);
+    color: var(--Text);
+}
+
+h1,h2,h3,h4,h5,h6{
+    font-family: "Playfair Display", serif;
+}
+
+
+/* navbar stylig */
+div.topNav{
+    @apply flex justify-between px-14 py-3 text-sm bg-[var(--Accent)];
+}
+
+div.topNav > div.left__topNav {
+    @apply  w-[500px] flex justify-between;
+}
+
+div.left__topNav > p span {
+    @apply font-semibold ;
+}
+
+div.topNav > div.social__media-icons  {
+    @apply flex gap-2;
+}
+
+/* bottom nav */
+.bottomNav {
+    @apply h-[90px] flex justify-around 
+    items-center px-14 py-1 border overflow-hidden
+}
+
+/* navbar links */
+div.bottomNav > ul.nav__link {
+    @apply grow flex justify-around font-semibold  ;
+}
+
+/* navbar logo img */
+div.logo__img  {
+    @apply w-[200px] p-0
+}
+div.logo__img > img {
+    @apply w-full h-full 
+}
+
+
+/* hero container */
+section.hero__container {
+    @apply h-screen bg-[url('/images/hero_bg-img.webp')] 
+    bg-cover bg-center bg-no-repeat flex justify-center items-center ;
+}
+
+/* hero image */
+section.hero__container > div.hero__image{
+   @apply w-full h-full
+}
+
+div.hero__image > div img{
+    @apply w-[500px]
+}
+div.hero__image > img{
+    @apply w-full h-full
+}
+
+
+/* hero text */
+section.hero__container > div.hero__text {
+    @apply w-full h-full
+}
+

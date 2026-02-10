@@ -1,0 +1,12 @@
+
+## color ###
+primary: #6B3E26 (Dark Brown)
+Secondary: #A47148 (Light Brown)
+Accent: #D2B48C (Tan / Cream)
+Background:  #FAF7F2 (Soft White)
+Text: #2B1B12 (Deep Brown)
+
+### font/text ###
+H1-H6 :- playfair Display
+body/Text: Poppin
+
